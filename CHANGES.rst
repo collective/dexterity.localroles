@@ -11,6 +11,8 @@ Changelog
   [chris-adam]
 - Used pkgutil-style namespace packages, so PEP 420 packages of the same namespace are not hidden.
   [chris-adam]
+- Added Plone 6.2 support.
+  [chris-adam]
 
 
 2.0.0b2 (2026-08-14)

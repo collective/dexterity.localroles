@@ -10,17 +10,23 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-22.04
+    runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
         include:
           - python: 2.7.18
             plone: 4.3
+            os: ubuntu-22.04
           - python: 3.10.11
             plone: "6.0"
+            os: ubuntu-22.04
           - python: 3.13.1
             plone: "6.1"
+            os: ubuntu-22.04
+          - python: 3.13.1
+            plone: "6.2"
+            os: ubuntu-26.04
     steps:
       - name: Checkout
         uses: actions/checkout@v4
